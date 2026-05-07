@@ -1,0 +1,9 @@
+{
+  "name": "pacto-web",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npx serve . -p 3000",
+    "build": "echo 'Static site — no build step'",
+    "deploy": "npx vercel --prod"
+  }
+}
